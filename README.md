@@ -82,7 +82,7 @@ I'm a Technical Specialist and Full-Stack Developer passionate about building re
 
 ## ✨ Highlights:
 
-- 7+ years of experience in Angular / Full-Stack Development
+- 8+ years of experience in Angular / Full-Stack Development
 - 2+ years React.js & React Native experience
 - Strong cloud expertise: AWS, Elastic Search, S3
 - API Integrations: Stripe, Razorpay, dLocal, Socket.IO
